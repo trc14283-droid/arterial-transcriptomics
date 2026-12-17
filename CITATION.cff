@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the archived release."
+type: software
+title: "Arterial transcriptomics analysis software"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Chang
+    given-names: Hong
+  - family-names: Wang
+    given-names: Yu
+  - family-names: Qi
+    given-names: Fei
+keywords:
+  - abdominal aortic aneurysm
+  - peripheral atherosclerosis
+  - smooth muscle
+  - extracellular matrix
+  - transcriptomics
